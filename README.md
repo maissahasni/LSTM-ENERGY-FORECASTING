@@ -336,7 +336,7 @@ This project is open source and available under the MIT License.
 
 For questions, issues, or suggestions:
 - Open an issue on GitHub
-- Contact: [your-email@example.com]
+- Contact: maissa.hasni@esprit.tn
 
 ## Acknowledgments
 
